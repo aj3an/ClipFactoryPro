@@ -1,0 +1,20 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller build files
+build/
+dist/
+*.spec
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+desktop.ini
+
+# Environment files
+*.env
