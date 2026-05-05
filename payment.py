@@ -428,7 +428,7 @@ def success():
 
 @app.route('/download')
 def download():
-    return send_from_directory(directory=os.path.join(os.path.dirname(__file__), 'dist'), path='Clipper.exe', as_attachment=True)
+    return send_from_directory(directory=os.path.dirname(__file__), path='Clipper.exe', as_attachment=True)
 
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=int(os.environ.get('PORT', 5001)))
